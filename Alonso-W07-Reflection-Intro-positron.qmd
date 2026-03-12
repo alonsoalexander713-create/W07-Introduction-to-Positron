@@ -1,0 +1,61 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Alexander Alonso"
+date: "03-11-26"
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    code-link: true
+    embed-resources: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Reflection on W07: Introduction to Positron
+
+## Prompt 1: Download and Install Positron
+
+**Download and Install Positron. As you watch the videos in Step 1 and Step 3, follow the activities in the video and be familiar with Positron.**
+
+I downloaded and installed Positron and followed with the videos in Step 1 and Step 3. 
+
+## Prompt 2: What do you like about Positron compared with RStudio?
+
+**Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?**
+
+Positron has some cool features things about it that make it better than RStudio. One thing I like is that Positron is as a one-stop for both R and Python, while RStudio is mainly focused on R. So if I ever wanted to get more into Python, this makes it easier to learn in one place without switching. Positron also feels more modern. This is probably because it has the same technology as VS Code, which makes it faster. The layout is easy to go through, and the panels like the console, editor, and variables viewer make it easy to look at data and projects.
+
+Another feature I like is the data exploration and AI support of Positron. The data viewer gives summaries like mini-histograms, missing value indicators, and quick filtering tools that make it easy to get datasets without writing a lot of code. Positron also has an AI assistant do things like help generate code, summarize data, or explain plots, which is nice when learning new concepts. Overall, Positron feels like a more modern and powerful version of RStudio that has good features.
+
+## Prompt 3: AI in Positron
+
+### 3.1 Describe the various ways you can use AI inside Positron
+
+**Describe the various ways you can use AI inside Positron. Some are free while others are not.**
+
+Positron allows you to use AI in different ways like coding and data analysis. One big thing is the Positron Assistant, which is built into the IDE. You can chat with it in the sidebar to ask questions, generate code, or get help with errors, which I need a lot. It can give suggestions with some changes into your script. Another tool is Databot, which is meant for exploratory data analysis. Databot can ask questions about my data, write R or Python code, then run it, and tells me the next steps for analysis. Some AI tools are free, but most need you to connect to an external model using an API key. 
+
+### 3.2 Which AI tools have you installed or set up?
+
+**Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?**
+
+In Positron, the main AI tools that were open were the Positron Assistant, the Databot extension, and GitHub Copilot. The Assistant is already in the IDE and helps with things like problems with code, generating, or giving out improvements. Databot is more on data analysis because it writes and runs code for datasets and generates reports. I found the Positron Assistant useful because it can see everything, which makes it easy to fix problems quickly. 
+
+### 3.3 GitHub Copilot Education
+
+![](images/copilot-acceptance.png) 
+
+**Play with it and do you find it helpful or distracting? Please e elaborate**
+
+I applied for GitHub Copilot through the GitHub Education program and I was accepted. After using it, I found it helpful for suggesting code and doing small things quickly. It makes writing code faster, but I still needed to double-check to make sure everything was correct.
+
+## Prompt 4: Publish this report to GitHub Pages
+
+**Publish this report to GitHub Pages and provide a URL to the GitHub Pages for the report. Note that although both GitHub Pages and GitHub repo are online, they are different. GitHub Pages is a website publishing service that hosts the rendered HTML from a QMD file.**
+
+I published my report using GitHub Pages so the rendered HTML file can be seen online. 
+
+ GitHub Pages URL
